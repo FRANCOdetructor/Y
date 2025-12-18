@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Para Ti 🌷</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+    font-family: 'Segoe UI', sans-serif;
+    margin:0;
+    background:#fff5f8;
+    text-align:center;
+}
+
+h1{
+    color:#c2185b;
+    padding:20px 10px 10px;
+}
+
+p.intro{
+    color:#555;
+    padding:0 20px 20px;
+    font-size:17px;
+}
+
+.frase{
+    font-style:italic;
+    color:#444;
+    margin:25px 20px 10px;
+}
+
+.galeria{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px,1fr));
+    gap:12px;
+    padding:15px;
+}
+
+.galeria img{
+    width:100%;
+    border-radius:15px;
+    box-shadow:0 4px 8px rgba(0,0,0,.2);
+    cursor:pointer;
+    animation: fadeIn 2s ease forwards;
+    opacity:0;
+    transition: transform 0.3s ease;
+}
+
+.galeria img:active{
+    transform: scale(1.08);
+}
+
+@keyframes fadeIn{
+    to{ opacity:1; }
+}
+
+footer{
+    padding:30px 20px;
+    font-size:16px;
+    color:#777;
+}
+</style>
+</head>
+
+<body>
+
+<h1>🌸 Un pequeño recuerdo para ti 🌸</h1>
+
+<p class="intro">
+Cada imagen guarda un momento,<br>
+cada momento una bendición 💗
+</p>
+
+<div class="frase">
+“Dios hace hermosas todas las cosas a su tiempo.”<br>
+<b>Eclesiastés 3:11</b>
+</div>
+
+<div class="galeria">
+    <img src="fotos/1.jpeg">
+    <img src="fotos/2.jpeg">
+    <img src="fotos/3.jpeg">
+    <img src="fotos/4.jpeg">
+    <img src="fotos/5.jpeg">
+    <img src="fotos/6.jpeg">
+    <img src="fotos/7.jpeg">
+    <img src="fotos/8.jpeg">
+    <img src="fotos/9.jpeg">
+    <img src="fotos/10.jpeg">
+    <img src="fotos/11.jpeg">
+    <img src="fotos/12.jpeg">
+    <img src="fotos/13.jpeg">
+    <img src="fotos/14.jpeg">
+    <img src="fotos/15.jpeg">
+    <img src="fotos/16.jpeg">
+    <img src="fotos/17.jpeg">
+    <img src="fotos/18.jpeg">
+    <img src="fotos/19.jpeg">
+    <img src="fotos/20.jpeg">
+    <img src="fotos/21.jpeg">
+    <img src="fotos/22.jpeg">
+    <img src="fotos/23.jpeg">
+    <img src="fotos/24.jpeg">
+    <img src="fotos/25.jpeg">
+    <img src="fotos/26.jpeg">
+</div>
+
+<footer>
+Gracias por existir 🌷<br>
+Este detalle es solo un reflejo
+</footer>
+
+<!-- 🎵 MÚSICA -->
+<audio id="bgMusic" autoplay loop muted>
+    <source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+document.body.addEventListener("click", () => {
+    const audio = document.getElementById("bgMusic");
+    audio.muted = false;
+    audio.volume = 0.6;
+}, { once: true });
+</script>
+
+</body>
+</html>
